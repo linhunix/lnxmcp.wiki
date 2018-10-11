@@ -4,7 +4,7 @@ Is a simple MCP/MVC framework with out compose or other features an compatible w
 
 It's a reflection framework and not a solid framework 
  
-for more info [[https://github.com/linhunix/lnxmcp/wiki/ Wiki GitHub Pages]] 
+for more info [[Wiki GitHub Pages|https://github.com/linhunix/lnxmcp/wiki/]] 
 
 It is implement:
  - simple log service 
