@@ -1,2 +1,3 @@
 - ->header($header,$flagend);
 - ->controller($callname,$ispreload,$scopeIn,$modinit,$subcall);
+- ->query($callname,$ispreload,$scopeIn,$modinit,$subcall);
