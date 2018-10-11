@@ -1,1 +1,0 @@
-Menu of LNXMCP
