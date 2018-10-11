@@ -1,0 +1,1 @@
+->controller($callname,$ispreload,$scopeIn,$modinit,$subcall);
