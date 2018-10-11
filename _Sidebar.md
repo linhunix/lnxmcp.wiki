@@ -1,10 +1,8 @@
 * Main
 
-**[[Config]]/cfg
+  * [[Config]]
 
 
 * Base Module
-
-** [[Database]]
-
-** [[Mail]]
+  * [[Database]]
+  * [[Mail]]
