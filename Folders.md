@@ -1,5 +1,8 @@
   - mcp: Mcp base code
   - App: application code
-  - mcp_test : Mcp test suite
+  - App/query: application query (see [[Database]])
+  - App/tags: application tags (see [[Tags]] )
+  - App/menus: application menus ( see [[Menus]] )
+  - mcp_test : Mcp test suite (see [[Check]] )
   - mcp_module : Mcp extra module 
   - Tools: Many tools and scripts 
