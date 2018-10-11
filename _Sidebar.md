@@ -1,4 +1,4 @@
-* [[Home|https://github.com/linhunix/lnxmcp/wik]]
+* [[Home|https://github.com/linhunix/lnxmcp/wiki/]]
 * Main
   * [[Folders]]
   * [[Config]]
