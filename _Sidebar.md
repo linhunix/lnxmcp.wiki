@@ -1,5 +1,10 @@
 * Main
-**[[Config /cfg]]
+
+**[[Config]]/cfg
+
+
 * Base Module
-** [[Database :Pdo]]
-** [[Mail :Mail]]
+
+** [[Database]]
+
+** [[Mail]]
