@@ -1,6 +1,8 @@
 Master Control Program
 =========================
-Is a simple MCP/MVC framework with out compose or other features an compatible with php 5.3 and more 
+Is a simple MCP/MVC Code Manager 
+It Work **With** or **Without** composer 
+And can work with php 5.3 and more 
 
 It's a reflection framework and not a solid framework 
  
