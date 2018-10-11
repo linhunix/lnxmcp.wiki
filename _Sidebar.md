@@ -1,5 +1,5 @@
 * Main
-  * [[folders]]
+  * [[Folders]]
   * [[Config]]
   * [[Base Call]]
   * [[Command]]
