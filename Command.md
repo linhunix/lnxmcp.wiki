@@ -1,4 +1,6 @@
 lnxmcp()
+
+Standard
 - ->header($header,$flagend);
 - ->controller($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
 - ->service($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
