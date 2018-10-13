@@ -1,8 +1,11 @@
-  config.json
+## Init Config
+* /app.php - $lnxmcp_phar=>array() 
+  He was injected on the config as update of the default config 
+*  config.json
   - app.level : loggin level 
   - app.def: application tag name 
   - app.PreloadOnly: true if need the sistem working only on preload config
-  - [mail cause ] 
+ ## mail cause  
     - app.mail.smtp.host
     - app.mail.smtp.post
     - app.mail.smtp.user
