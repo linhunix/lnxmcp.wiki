@@ -1,8 +1,11 @@
-  - mcp: Mcp base code
+## Master Control Program Folder 
+  - mcp: base mcp code folder
+  - mcp_test : Mcp test suite (see [[Check]] )
+  - mcp_module : Mcp extra module 
+
+## Application Folder 
   - App: application code
   - App/dbj: application query (see [[Database]])
   - App/tags: application tags (see [[Tags]] )
   - App/menus: application menus ( see [[Menus]] )
-  - mcp_test : Mcp test suite (see [[Check]] )
-  - mcp_module : Mcp extra module 
   - Tools: Many tools and scripts 
