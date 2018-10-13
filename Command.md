@@ -17,11 +17,27 @@
 
     ex app.\<command\>.\<$callname\>
 
+  - $modinit|$scopeCtl["modinit"]
+
+    define the module to be used to init the callername
+
+  - $vendor|$scopeCtl["vendor"]
+
+    define the vendor to be used to init the callername
+
   - $path | $scopeCtl["path"]
 
     define the real path where is present the file to be run 
 
-    ex \<app.path\>/\<App\>/\<ModInit\>/\<type\>/\<callname\>\<type\>.php
+    ex \<app.path\>/\<vendor\>/\<ModInit\>/\<type\>/\<callname\>\<type\>.php
+
+    ex namespace \\\\\<vendor\>\\\<ModInit\>\\\<type\>\\\<callname\>\<type\>
+
+  - $ispreload|$scopeCtl["ispreload"]
+
+    boolean value - define if only load a configuration (true) or need esecute the run method (false)
+
+
 
 
 ### Standard
