@@ -4,8 +4,8 @@
 ### Config folder 
 * mcp.setting.php
 * mcp.setting.json
-* config.<hostname>.json
-* config.<env>.json
+* config.\<hostname\>.json
+* config.\<env\>.json
 
  ### Base parameters
  #### Debuggin
