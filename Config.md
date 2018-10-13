@@ -10,7 +10,7 @@
  #### Application 
   - app.def: application tag name 
   - app.PreloadOnly:boolean  true if need the sistem working only on preload config
- #### Path Manager - see [[Folder]]
+ #### Path Manager - see [[Folders]]
   - app.path:root folder
   - mcp.path.module   def:$app_path."/mcp_module/",
   - app.path.query    def:$app_path."/App/dbj/",
