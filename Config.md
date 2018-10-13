@@ -6,9 +6,10 @@
  ### Base parameters
  #### Debuggin
   - app.level : loggin level 
-  - app.def: application tag name 
+  - app.debug (boolean) 
  #### Application 
-  - app.PreloadOnly: true if need the sistem working only on preload config
+  - app.def: application tag name 
+  - app.PreloadOnly:boolean  true if need the sistem working only on preload config
  ### mail cause  
     - app.mail.smtp.host
     - app.mail.smtp.post
