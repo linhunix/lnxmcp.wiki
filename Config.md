@@ -1,7 +1,11 @@
 ## Init Config
 * /app.php - $lnxmcp_phar=>array() 
   He was injected on the config as update of the default config 
-*  config.json
+### Config folder 
+* mcp.setting.php
+* mcp.setting.json
+* config.<hostname>.json
+* config.<env>.json
 
  ### Base parameters
  #### Debuggin
