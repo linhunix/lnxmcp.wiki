@@ -6,7 +6,7 @@
 
 
 ### Standard (var $type or \<command\>)
-- ->[[header]]($header,$flagend);
+- ->[[header]] ($header,$flagend);
 
 - ->controller($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
 
