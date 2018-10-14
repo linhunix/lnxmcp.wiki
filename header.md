@@ -2,6 +2,6 @@
   on $scopectl var
   - "header" is $header
 
-  on sequencer 
+  on [[sequencer]] 
   - "header": with $flagend=false
   - "headerClose" with falgend=true
