@@ -6,7 +6,7 @@ lnxmcp()->tags(\<mytag\>);
 
 it search on cfg "app.tags.\<mytag\>" array
 o on [[Folders]] tags /\<mytag\>.json
-...
-On the future probably it will added a table on databases dedicate 
+
+.. On the future probably it will added a table on databases dedicate 
 
 inside the array is present a list of sequence ordinates;
