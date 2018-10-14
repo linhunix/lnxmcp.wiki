@@ -37,13 +37,28 @@
 
     boolean value - define if only load a configuration (true) or need esecute the run method (false)
 
+  - $subcall | $scopeCtl["subcall"]
 
+    used to define a special method use to esecute or init a specific module
 
+  - $type | $scopeCtl["type"]
+    
+    typology of module used on this spcific call 
 
-### Standard
+    ex Controller / Api / Block / Page / Service .....
+
+  - $ScopeIn | $scopeCtl[input] or normal input val
+
+    Input value array need to execute the program 
+
+  - $scopeOut 
+
+    Output value array as result of the execution of this specific module 
+
+### Standard (var $type )
 - ->header($header,$flagend);
 
-on scopectl var
+on $scopectl var
   - "header" is $header
 
 on sequencer 
@@ -51,6 +66,8 @@ on sequencer
   - "headerClose" with falgend=true
 
 - ->controller($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
+
+    run a specific controlle and return $scopeout vars 
 - ->service($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
 - ->api($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
 
