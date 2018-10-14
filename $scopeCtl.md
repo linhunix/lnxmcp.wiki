@@ -37,3 +37,5 @@
     typology of module used on this spcific call 
 
     ex Controller / Api / Block / Page / Service .....
+
+  - [[$scopeIn]] | $scopeCtl["input"]
