@@ -1,4 +1,4 @@
-Tags is similar a menus features
+Tags is similar a [[menus]] features
 but it work like a block 
 
 lnxMcpTag(\<mytag\>);
