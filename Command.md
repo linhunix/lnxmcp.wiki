@@ -1,10 +1,3 @@
-## usage 
- -  $scopeOut=lnxmcp()->module (**$callname**,$path,$ispreload,$scopeIn,$modinit,$subcall,$vendor,$type)
-    Esecute a module with return 
- -  lnxmcp()->template (**$callname**,$path,$ispreload,$scopeIn,$modinit,$subcall,$vendor,$type)
-    Esecute a template with out return (render)
- -  [[$scopeOut]]=lnxmcp()->runCommand([[$scopeCtl]],[[$scopeIn]]);
- -  [[$scopeOut]]=lnxmcp()->**\<command\>**($args);
 
 ### Primary Vars 
   see [[$scopeCtl]]
