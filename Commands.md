@@ -4,9 +4,6 @@
 -  see [[$scopeIn]]
 -  see [[$scopeOut]]
 
-  - $scopeOut 
-
-    Output value array as result of the execution of this specific module 
 
 ### Standard (var $type or \<command\>)
 - ->header($header,$flagend);
