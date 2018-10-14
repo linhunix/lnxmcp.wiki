@@ -1,9 +1,8 @@
 
 ### Primary Vars 
-  see [[$scopeCtl]]
-  - $ScopeIn | $scopeCtl[input] or normal input val
-
-    Input value array need to execute the program 
+-  see [[$scopeCtl]]
+-  see [[$scopeIn]]
+-  see [[$scopeOut]]
 
   - $scopeOut 
 
