@@ -55,7 +55,7 @@
 
     Output value array as result of the execution of this specific module 
 
-### Standard (var $type )
+### Standard (var $type or \<command\>)
 - ->header($header,$flagend);
 
 on $scopectl var
