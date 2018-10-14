@@ -15,4 +15,16 @@
 [[database]]
 - ->query($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
 - ->queryR($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
+- ->queryCommonR($callname,$ispreload,$scopeIn,$modinit,$subcall);
 
+
+#### Template 
+- ->[[page]] ($page, $scopeIn, $modinit,$vendor)
+- ->[[block]] ($block, $scopeIn, $modinit,$vendor)
+
+[[mail]]
+- ->mail($page, $scopeIn, $modinit)
+
+#### Complex
+ - ->[[showPage]] ($block, $scopeIn, $modinit, $pageinit)
+ - ->[[showBlock]] ($block, $scopeIn, $modinit, $pageinit)
