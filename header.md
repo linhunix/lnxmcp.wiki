@@ -1,5 +1,5 @@
 
-  on $scopectl var
+  on [[$scopectl]] var
   - "header" is $header
 
   on [[sequencer]] 
