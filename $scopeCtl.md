@@ -16,7 +16,7 @@
 
     define the vendor to be used to init the callername
 
-  - $path | $scopeCtl["path"]
+  - $path | $scopeCtl["path"] see [[Folders]]
 
     define the real path where is present the file to be run 
 
