@@ -3,7 +3,7 @@
   * [[Folders]]
   * [[Config]]
   * [[Base Call]]
-  * [[Command]]
+  * [[Commands]]
   * [[Tags]]
   * [[Menus]]
   * [[Routes]]
