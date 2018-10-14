@@ -1,19 +1,12 @@
 
 ### Primary Vars 
--  see [[$scopeCtl]]
+-  see [[$scopeCtl]] (include all commands vars )
 -  see [[$scopeIn]]
 -  see [[$scopeOut]]
 
 
 ### Standard (var $type or \<command\>)
-- ->header($header,$flagend);
-
-on $scopectl var
-  - "header" is $header
-
-on sequencer 
-  - "header": with $flagend=false
-  - "headerClose" with falgend=true
+- ->[[header]]($header,$flagend);
 
 - ->controller($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
 
