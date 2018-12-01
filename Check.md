@@ -20,7 +20,7 @@ any test is a json with this specific arguments :
 as options
 - mcp_include_libs : libs to include before test 
 - mcp_include_class : as alternative  class load (instanceof mcpCheckModel) before test 
-- mcp_check_in
+- mcp_check_in :input arguments 
 
 as required:
 - mcp_check_type :type of check
