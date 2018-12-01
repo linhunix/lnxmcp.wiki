@@ -23,9 +23,15 @@ as options
 - mcp_check_in :input arguments 
 
 as required:
-- mcp_check_type :type of check
-- mcp_check_module : module that need to check
 - mcp_check_name : name of module to be check
+- mcp_check_ctl : module that need to check
+- mcp_check_type :type of check
+  the type is 
+  - cfg : general config
+  - command : run command 
+  - sequence : run sequence
+  - menu : run menu
+  - tag : run tag 
 - mcp_check_out : array of value to be checked
   for any values check 
   -  mcp_check_isset : check only if is setted 
