@@ -26,4 +26,11 @@ as required:
 - mcp_check_type :type of check
 - mcp_check_module : module that need to check
 - mcp_check_name : name of module to be check
-- mcp_check_out : array of value to be checked 
+- mcp_check_out : array of value to be checked
+  for any values check 
+  -  mcp_check_isset : check only if is setted 
+  -  mcp_check_array : check if an array
+  -  mcp_check_false : if is false 
+  -  mcp_check_true  : if is true
+  -  mcp_check_num   : if is number
+  - by default : if the res is the same of the request 
