@@ -5,7 +5,7 @@ Is a simple MCP/MVC Code Manager.
 It Work **With** or **Without** composer.
 
 ### Why MCP? ###
-The big difference of a standard **mvc** and **mvp** is the presence obbligatories of a central code.
+The big difference of a standard **mvc** and **mvp** is the presence obbligatories of a central code 
 and your functionality is an extension of it.
 Example of mvp or mvc are :
 - Slim 
