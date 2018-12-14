@@ -6,7 +6,8 @@ It Work **With** or **Without** composer.
 
 ### Why MCP? ###
 The big difference of a standard **mvc** and **mvp** is the presence obbligatories of a central code.
-and your functionality is an extension of it :
+and your functionality is an extension of it.
+Example of mvp or mvc are :
 - Slim 
 - Laravel
 
