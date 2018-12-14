@@ -13,7 +13,9 @@ Example of mvp or mvc are :
 
         Web >> MVP/MVC >> Your Code (as an extension of MVP/MVC);
 
-**A MCP is a layer, whe you ad this on your code, then is automatic extended with this features**
+**A MCP is a layer, where you ad this on your code, then is automatic extended with this features**
+
+a simila example is jquery and jquery mobile library 
 
         Web >> Your Code << MCP >> New Features;
     
