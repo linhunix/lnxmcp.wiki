@@ -7,3 +7,4 @@ your code ...... or your html content
 `<? lnxmcp()->showblock("callback"); ?>`
 
 **Folder: App\tpl\callback\Block\callbackBlock.inc.php**
+''<div>hello word by my block</div>'' 
