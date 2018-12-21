@@ -39,7 +39,7 @@ your code ...... or your html content
 > `}`
 
 
-** logfile **
+**Log file**
 > [MyApp][1545390348][2018-12-21 11:05:52][25]:MCP>>showBlock>>callback
 >
 > [MyApp][1545390348][2018-12-21 11:05:52][25]:MCP>>MyApp>>controller>>callback
