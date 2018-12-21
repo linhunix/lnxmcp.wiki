@@ -11,8 +11,10 @@ your code ...... or your html content
 `<div>hello word by my block</div>`
 
 **App\mod\callback\Controller\callbackController.php**
-`<?php`
-`//namespace [MiaApp|LinHUniX]\callback\Controller; on php 5.4 on more`
+
+`<?php
+
+//namespace [MiaApp|LinHUniX]\callback\Controller; on php 5.4 on more`
 `use LinHUniX\Mcp\Model\mcpBaseModelClass;`
 `//class callbackController extends mcpBaseModelClass { on php 5.4 or more`
 `class mcpapp_callback_Controller_callback extends mcpBaseModelClass { // on php less or equal 5.3`
