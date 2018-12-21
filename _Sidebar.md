@@ -16,3 +16,4 @@
   * [[Check]]
 
 * Example
+ [[Example ShowBlock]]
