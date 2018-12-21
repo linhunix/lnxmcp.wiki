@@ -8,7 +8,7 @@ your code ...... or your html content
 
 **Folder: App\tpl\callback\Block\callbackBlock.inc.php**
 
-`<div>hello word by my block</div>`
+`<div><?=$scopeOut["return"]; ?>by my block</div>`
 
 **App\mod\callback\Controller\callbackController.php**
 
@@ -32,7 +32,7 @@ your code ...... or your html content
 >
 > `/// is empty waith to be implemented`
 >
-> `echo "<script>alert('imalive!!!');</script>";`
+> ` $this->argOut="HelloWord";`
 >
 > `}`
 >
