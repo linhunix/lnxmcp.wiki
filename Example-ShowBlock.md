@@ -12,17 +12,17 @@ your code ...... or your html content
 
 **App\mod\callback\Controller\callbackController.php**
 
-`<?php
+> `<?php`
 
-//namespace [MiaApp|LinHUniX]\callback\Controller; on php 5.4 on more
-use LinHUniX\Mcp\Model\mcpBaseModelClass;
-//class callbackController extends mcpBaseModelClass { on php 5.4 or more
-class mcpapp_callback_Controller_callback extends mcpBaseModelClass { // on php less or equal 5.3
-/**
-*  Ideally this method shuld be used to insert the model code and the other are to be used only as normal
-*/
-protected function moduleCore() {
-/// is empty waith to be implemented
-echo "<script>alert('imalive!!!');</script>";
-}
-}`
+> `//namespace [MiaApp|LinHUniX]\callback\Controller; on php 5.4 on more`
+> `use LinHUniX\Mcp\Model\mcpBaseModelClass;`
+> `//class callbackController extends mcpBaseModelClass { on php 5.4 or more`
+> `class mcpapp_callback_Controller_callback extends mcpBaseModelClass { // on php less or equal 5.3`
+> `/**`
+> `*  Ideally this method shuld be used to insert the model code and the other are to be used only as normal`
+> `*/`
+> `protected function moduleCore() {`
+> `/// is empty waith to be implemented`
+> `echo "<script>alert('imalive!!!');</script>";`
+> `}`
+> `}`
