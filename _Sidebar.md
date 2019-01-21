@@ -7,6 +7,8 @@
   * [[Tags]]
   * [[Menus]]
   * [[Routes]]
+  * [[Debug]]
+  * [[Error]]
 
 * Base Module
   * [[Database]]
