@@ -9,6 +9,8 @@
   * [[Routes]]
   * [[Debug]]
   * [[Error]]
+  * [[Language]]
+  * [[Browser data]]
 
 * Base Module
   * [[Database]]
