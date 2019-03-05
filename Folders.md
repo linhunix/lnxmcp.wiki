@@ -11,4 +11,4 @@
   - Tools: Many tools and scripts 
   - work : work directory
   - work/cache : cache directory
-  - work/sqlite: sqllite folder
+  - work/sqlite : sqllite folder
