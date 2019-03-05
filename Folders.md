@@ -9,3 +9,6 @@
   - App/tags: application tags (see [[Tags]] )
   - App/menus: application menus ( see [[Menus]] )
   - Tools: Many tools and scripts 
+  - work : work directory
+  - work/cache : cache directory
+  - work/sqlite: sqllite folder
