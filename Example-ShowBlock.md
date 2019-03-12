@@ -1,3 +1,5 @@
+[https://github.com/linhunix/lnxmcp/tree/3.4.0/mcp_example| for more example]
+
 **your_file.php**
 
 `<? /*LNXMCP-INIT*/ if (function_exists("lnxmcp")==false){ include $_SERVER["DOCUMENT_ROOT"]."/app.php" ; }; lnxmcp()->imhere(); /*LNXMCP-END*/ ?>`
