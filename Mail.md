@@ -16,4 +16,4 @@ on settings
 
 ### test mail 
     - app.mail.test 
-if setted al mail was send to mail test for check 
+if setted all mail was send to mail test for check 
