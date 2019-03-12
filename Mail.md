@@ -13,3 +13,7 @@ on settings
     - app.mail.file.log
     - app.mail.domaine
     - app.mail.from   
+
+### test mail 
+    - app.mail.test 
+if setted al mail was send to mail test for check 
