@@ -1,4 +1,5 @@
-[https://github.com/linhunix/lnxmcp/tree/3.4.0/mcp_example| for more example]
+[https://github.com/linhunix/lnxmcp/tree/3.4.0/mcp_example](for more example on code 3.4.0)
+
 
 **your_file.php**
 
