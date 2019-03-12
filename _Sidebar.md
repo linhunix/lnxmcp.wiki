@@ -11,7 +11,7 @@
   * [[Error]]
   * [[Language]]
   * [[Browser data]]
-  * [[common]]
+  * [[Common]]
 
 * Base Module
   * [[Database]]
