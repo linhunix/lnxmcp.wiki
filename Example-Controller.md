@@ -1,9 +1,9 @@
 > <?php
 
-> namespace \UecForum\seo\Controller;
+> namespace \<Vendor>\<Module>\Controller;
 > use LinHUniX\Mcp\Model\mcpBaseModelClass;
 
-> class metaController extends mcpBaseModelClass {
+> class <MyLabel>Controller extends mcpBaseModelClass {
 
 >     /**
 >      *  Ideally this method shuld be used to insert the model code and the other are to be used only as normal
