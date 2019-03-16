@@ -22,3 +22,4 @@
 
 * Example
   * [[Example ShowBlock]]
+  * [[Example Controller]]
