@@ -1,5 +1,4 @@
-`
- <?php
+`<?php
 
  namespace \<Vendor>\<Module>\Controller;
 
