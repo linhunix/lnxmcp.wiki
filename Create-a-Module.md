@@ -1,11 +1,11 @@
 `<?php
 /**
  * <DESCRIPTION>
- */
-namespace App\<Module>\Controller;
-use LinHUniX\Mcp\Model\mcpBaseModelClass;
+ */`
+`namespace App\<Module>\Controller;
+ use LinHUniX\Mcp\Model\mcpBaseModelClass;`
 
-class <Name>Controller extends mcpBaseModelClass {
+`class <Name>Controller extends mcpBaseModelClass {
 
     /**
      *  Ideally this method shuld be used to insert 
