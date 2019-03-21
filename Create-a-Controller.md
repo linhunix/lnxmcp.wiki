@@ -16,7 +16,9 @@
      *  the model code and the other are to be used only as normal
      */
     protected function moduleCore() {
+        $mydataarray=$this->argIn;
         /// is empty waith to be implemented
+        $this->argOut=$arrayout;
     }
 
     /**
