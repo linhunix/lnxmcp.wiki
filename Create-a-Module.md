@@ -1,11 +1,15 @@
-`<?php
-/**
- * <DESCRIPTION>
- */`
-`namespace App\<Module>\Controller;
- use LinHUniX\Mcp\Model\mcpBaseModelClass;`
+`
+    <?php
+    /**
+     * <DESCRIPTION>
+     */
 
-`class <Name>Controller extends mcpBaseModelClass {
+    namespace App\<Module>\Controller;
+
+    use LinHUniX\Mcp\Model\mcpBaseModelClass;`
+
+
+    class <Name>Controller extends mcpBaseModelClass {
 
     /**
      *  Ideally this method shuld be used to insert 
@@ -23,4 +27,4 @@
         /// is empty waith to be implemented
     }
 
-}`
+    }`
