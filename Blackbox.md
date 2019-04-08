@@ -17,6 +17,10 @@ lnxmcp v3 introduce the array blackbox logic
     * [ipl] execution state messages 
     * [msg] execution message 
 
+## Why
+because an array is easy do define is compatible with json, shell argv, and rest api
+and can be manipulate from non php developer (ex customer ) 
 
+ 
 
  
