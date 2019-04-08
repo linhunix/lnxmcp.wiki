@@ -1,5 +1,6 @@
 * [[Home|https://github.com/linhunix/lnxmcp/wiki/]]
-* Main
+* [[Blackbox]]
+* Core
   * [[Folders]]
   * [[Config]]
   * [[Base Call]]
