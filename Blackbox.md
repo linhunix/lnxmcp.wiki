@@ -6,7 +6,7 @@ lnxmcp v3 introduce the array blackbox logic
 
 * lnxmcp blackbox 
 
-    [arrays in  ($scopeCtl and $scopeIn)] -> blackbox -> [array out ("return" as data and (status , ipl and msg) as control)]
+    [arrays in ] -> blackbox -> [array out ]
 
   * arrays in are:
     * $scopeCtl (Control parameters )
