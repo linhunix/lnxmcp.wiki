@@ -26,6 +26,9 @@ A blackbox is an code where the develop or the designer don't need to know the c
 because an array is easy do define is compatible with json, shell argv, and rest api
 and can be manipulate from non php developer (ex customer ) 
 
+And more, the black box logic, permitting to a developer or the designer to use the functionality since the first second, and so reduce the productive time. 
+
+
  
 
  
