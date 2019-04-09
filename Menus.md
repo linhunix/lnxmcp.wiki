@@ -5,6 +5,6 @@ lnxmcp()->runmenu(\<mymenu\>);
 
 it should be present:
 - on cfg app.menus.\<mymenu\> or 
-- on [[Folders]] menus/\<mymenu\>.json
+- on [[Folders]] App/mnu/\<mymenu\>.json
 
 It contains a ordered sequence of commands
