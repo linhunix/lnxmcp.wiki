@@ -5,7 +5,8 @@ but it work like a block
 * lnxmcp()->tags(\<mytag\>);
 
 it search on cfg "app.tags.\<mytag\>" array
-o on [[Folders]] tags /\<mytag\>.json
+
+or on [[Folders]] tags /\<mytag\>.json
 
 .. On the future probably it will added a table on databases dedicate 
 
