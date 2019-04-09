@@ -7,4 +7,4 @@ it should be present:
 - on cfg app.menus.\<mymenu\> or 
 - on [[Folders]] App/mnu/\<mymenu\>.json
 
-It contains a ordered sequence of commands
+It contains a ordered list of command for [[runSequence]]
