@@ -1,7 +1,7 @@
 Menus is a special tags 
 that contains a commands sequence 
 
-lnxmcp()->runmenu(\<mymenu\>);
+lnxmcp()->runMenu(\<mymenu\>);
 
 it should be present:
 - on cfg app.menus.\<mymenu\> or 
