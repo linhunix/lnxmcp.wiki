@@ -16,7 +16,7 @@ A blackbox is an code where the develop or the designer don't need to know the c
   * arrays in are:
     * [[$scopeCtl]] (Control parameters )
     * [[$scopeIn]] (Data input)
-  * arrays out are:
+  * arrays out are:( [[$scopeOut]] )
     * [return] data output
     * [status] status execution 
     * [ipl] execution state messages 
