@@ -1,8 +1,8 @@
 Tags is similar a [[menus]] features
 but it work like a block 
 
-* lnxMcpTag(\<mytag\>);
-* lnxmcp()->tags(\<mytag\>);
+* [[lnxMcpTag]] (\<mytag\>);
+* lnxmcp()->[[runtag]] (\<mytag\>);
 
 it search on cfg "app.tags.\<mytag\>" array
 
