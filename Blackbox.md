@@ -1,8 +1,13 @@
 lnxmcp v3 introduce the array blackbox logic 
 
+A blackbox is an code where the develop or the designer don't need to know the content but only the request information (As data in ) and the results (as data out ) 
+
 * standard concept 
 
     [data in] -> blackbox -> [data out]
+
+    [request] -> [ code ] -> [results ]
+
 
 * lnxmcp blackbox 
 
