@@ -23,8 +23,8 @@ A blackbox is an code where the develop or the designer don't need to know the c
     * [msg] execution message 
 
 ## The lnxmcp blackbox comand are :
-   * [[lnxmcptag]]  ()
-   * [[lnxmcpcmd]]  ()
+   * [[lnxMcpTag]]  ()
+   * [[lnxMcpCmd]]  ()
    * [[lnxHtmlPage]]  ()
    * lnxmcp()->[[runTag]]  ()
    * lnxmcp()->[[runCommand]] ()
