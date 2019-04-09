@@ -10,4 +10,4 @@ or on [[Folders]] tags /\<mytag\>.json
 
 .. On the future probably it will added a table on databases dedicate 
 
-inside the array is present a list of [[sequencer]] ordinates;
+inside the array is present a list of command used by [[runSequence]] command;
