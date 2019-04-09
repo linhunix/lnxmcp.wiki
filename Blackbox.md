@@ -22,6 +22,16 @@ A blackbox is an code where the develop or the designer don't need to know the c
     * [ipl] execution state messages 
     * [msg] execution message 
 
+## The lnxmcp blackbox comand are :
+   * [[lnxmcptag]]()
+   * [[lnxmcpcmd]]()
+   * [[lnxHtmlPage]]()
+   * lnxmcp()->[[runTag]]()
+   * lnxmcp()->[[runCommand]]()
+   * lnxmcp()->[[runSequence]]()
+   * lnxmcp()->[[runMenu]]()
+   * lnxmcp()->[[converTag]]()
+
 ## Why
 because an array is easy do define is compatible with json, shell argv, and rest api
 and can be manipulate from non php developer (ex customer ) 
