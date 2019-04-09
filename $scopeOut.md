@@ -5,7 +5,7 @@
     
  * standard has 
 
-    [return] data output
-    [status] status execution
-    [history] execution state messages
-    [msg] execution message
+    * [return] data output
+    * [status] status execution
+    * [history] execution state messages
+    * [msg] execution message
