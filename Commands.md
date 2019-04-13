@@ -22,7 +22,7 @@
 - ->[[block]] ($block, $scopeIn, $modinit,$vendor)
 
 [[mail]]
-- ->mail($page, $scopeIn, $modinit)
+- ->[[mail]] ($page, $scopeIn, $modinit)
 
 #### Complex
  - ->[[showPage]] ($block, $scopeIn, $modinit, $pageinit)
