@@ -13,11 +13,8 @@
 - ->[[api]] ($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
 
 [[database]]
-- ->query($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
-- ->queryR($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
-- ->queryCommonR($callname,$ispreload,$scopeIn,$modinit,$subcall);
-- ->queryJsonR($callname,$scopeIn,$modinit);
-- ->queryArrayR($scopeIn);
+- ->[[query]]($callname,$ispreload,$scopeIn,$modinit,$subcall,$vendor);
+
 
 
 #### Template 
