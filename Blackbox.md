@@ -32,6 +32,20 @@ A blackbox is an code where the develop or the designer don't need to know the c
    * lnxmcp()->[[runMenu]]  ()
    * lnxmcp()->[[converTag]]  ()
 
+the BlackBox command are  `$scopeCtl["type"]` :
+          * "exit": Exit without message
+          * "dumpexit": Exit with a dump and message 
+          * "print": Print the content on the $scopeIn
+          * "javascipt": Print the content on the $scopeIn as javascript <script></script>
+          * "clear": Clear $scopeIn;
+          * "header": Set Header ($scopeCtl["header"])
+          * "headerClose": same as Header but with exit 
+          * "load": load a class on lnxmcp standard [[lazyloader]]
+          * "run": load and run a class on lnxmcp standard [[lazyloader]]
+          * "driver":
+          * "query":
+          * "queryCommon":
+  
 ## Why
 because an array is easy do define is compatible with json, shell argv, and rest api
 and can be manipulate from non php developer (ex customer ) 
