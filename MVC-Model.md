@@ -57,6 +57,8 @@ so for example event "update"
 - update()
 - ApiEnd()
 
-
-
+The Structure on this case is : 
+                (Other Mcp Component)
+ScopeIn/Ctl array ->   <\//\> (controller/api class) ->return value
+                   (Service Class)
   
