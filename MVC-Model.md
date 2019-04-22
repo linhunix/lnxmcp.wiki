@@ -23,7 +23,7 @@ The routing is not manged inside the code and not need code to control it.
 
 This file control if a path or a  sub path (with "*" as filter ) require a header update and/or a redirect.
 
-2)App/mnu/home.<mypath>.json
+2) App/mnu/home.<mypath>.json
 
 The lnxmcp class define the first "/" as "home" and all sub "/" are converted in "." 
 so for example /dashboard => App/mnu/home.dashboard.json.
