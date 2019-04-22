@@ -33,7 +33,8 @@ On this case not need code but only remember the component need to be called.
 
 ### CONTRLLER CLASS // API CLASS
 
-The Controller Class is very easy class base on mcpControllerModelClass as extend of  mcpBaseModelClass.
+#### The Controller Class
+ is very easy class base on mcpControllerModelClass as extend of  mcpBaseModelClass.
 
 The extend class has a pre-defined custom protected methods:
 - moduleCore() is the standard business logic 
@@ -41,7 +42,8 @@ The extend class has a pre-defined custom protected methods:
 
 the Controller class if present call the service of this specific module to integrate the Model commmand.
 
-The Api class is an evolution of the Controller
+#### The Api class 
+is an evolution of the Controller based on mcpPageApiModelClass
 The pre-defined portected method for the custom business logic 
 - moduleSingleTon, this was run only at first execution 
 - ApiStart() used at init of execution 
