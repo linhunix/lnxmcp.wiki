@@ -1,5 +1,6 @@
 * [[Home|https://github.com/linhunix/lnxmcp/wiki/]]
 * [[Blackbox]]
+* [[MVC Model]]
 * Core
   * [[Folders]]
   * [[Config]]
